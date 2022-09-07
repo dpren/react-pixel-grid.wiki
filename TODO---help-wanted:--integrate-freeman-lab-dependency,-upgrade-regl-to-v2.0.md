@@ -1,4 +1,4 @@
-[freeman-lab/pixel-grid](https://github.com/freeman-lab/pixel-grid) uses `[regl](https://github.com/regl-project/regl)` `[^0.11.0](https://github.com/freeman-lab/pixel-grid/blob/master/package.json#L38)`
+[freeman-lab/pixel-grid](https://github.com/freeman-lab/pixel-grid) uses [`regl`](https://github.com/regl-project/regl) [`^0.11.0`](https://github.com/freeman-lab/pixel-grid/blob/master/package.json#L38)
 
 It works fine. 
 
